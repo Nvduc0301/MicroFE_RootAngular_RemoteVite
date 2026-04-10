@@ -1,0 +1,6 @@
+{
+  "catalogReact": {
+    "type": "module", 
+    "remoteEntry": "http://localhost:5001/assets/remoteEntry.js"
+  }
+}
